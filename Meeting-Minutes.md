@@ -233,6 +233,107 @@ For each page, the person making the page can create components as they see fit 
   * DELETE /encounters/:id kinda thing 
 * Everyone make issues for the above pages/components by Tuesday 8th Weekly meeting
 
+# A1 Sprint 1 Planning Meeting
+
+Date: 03/08<br>
+Minutes: Jiaru (Mercury)<br>
+Absent: Joel<br>
+
+## Agenda and notes
+
+* Go through project scoping doc, has everyone created their issues?
+  * Raina finishing last ticket 
+* Go through Mon 7th frontend doc, has everyone created their issues?
+  * Yes
+* Hazel: how is the CICD? is it done?
+  * Best time to set up is after basic structure 
+  * Will push out with first ticket push 
+* What other tasks were there?
+  * CRA done 
+* How is UI design going?
+  * Almost done
+  * Looking amazing!
+* Change weekly sprints to once-every-three-days sprints
+  * Subteams schedule bi-weekly sprints 
+* Component library? @UI
+  * Material UI 
+* Future issues approval process
+* Backend
+  * Repo & lint setup done 
+  * Need to get PR merged for service before any API is implemented
+
+## Frontend sprint plan
+
+* Frontend this sprint plans to get all common components done 
+  * Backend: what end points should we prioritise?
+* Allocate frontend components... list of components in Mon 7th doc in frontend folder 
+* 9 components, one person each i guess not including Raina & Cameron 
+* Break down into easy medium hard
+* New people can prob do easy ones - who are the new people
+* Who has done React/has experience?
+* Axios for api calls
+  * Yes
+* Frontend testing
+  * Jest + Enzyme
+* Assign yourselves to issues
+
+### Components assignment
+
+* Easy components
+  * Button - Darpan
+  * Avatar - Corban
+  * Input field - Calvin
+* Medium components
+  * Encounter card summary - Rushaan
+  * Modal pop up - Jiayou
+  * Search bar - Louis
+  * Nav bar - Hazel
+  * Encounter card full - Raina
+  * Person card - Jiaru
+  * Color + fonts file - Cameron
+
+### Timeline
+
+* Common components done by friday
+* By tues: most page pages - there will be peripheral stuff
+* By next fri: Wrap up final details
+
+## Backend sprint plan
+
+* Algolio - Autosuggest Lance 
+* Create/Delete Person
+* Create/Delete Encounter
+  * Jest for testing
+
+### Sprint 1
+
+1. Test data populated in mongodb (someone could probably do this sometime) Syon
+2. Encounter route (POST/GET) - Sherman, Syon, Hajin, Jimmy
+3. Person Route (POST/GET) - Seong, Hajin, Syon
+4. Algolia - Lance, Hajin
+5. Firebase Auth - Adam, Joel, Jimmy
+
+### Timeline
+
+* By friday: get POST/GET for Person/Encounter done, Algolio (indexing search & results) & Firebase Auth investigated on the side (hopefully create boilerplate for it in code)
+* By tues: get user endpoints (auth) done, get PUT/DELETE done for Person/Encounter
+* By friday: final details & optimise (esp pagination stuff) 
+
+## Action points
+
+* All
+  * Everyone add tags to the tickets you created 
+  * Everyone add a reviewer to their ticket 
+    * Pick anyone, doesn’t matter
+    * LGTM tickets that you were tagged in
+    * Add “approved” label to approved tickets 
+  * Add initial to your tickets (what you made)
+* Frontend
+  * Component issues as assigned above
+    * Assign yourself to the corresponding GH issue(s) 
+    * Reviewed and merged by Friday
+* Backend
+  * Complete assigned tasks
 
 
 
