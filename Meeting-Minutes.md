@@ -132,3 +132,38 @@ Minute taker: Seong<br>
   * Creating a document of users encountered
     * User details (Company, Location, social media link, etc...)
   * Create Initial Tickets
+
+# A1 Backend Meeting 2
+
+Date: 7/03/2022<br>
+Topic: Initial ticket creation + Naming conventions<br>
+Minute taker: Syon<br>
+
+## Agenda
+
+* Create tickets to handle:
+  * Mongoose Models/Schemas for:
+    * Users
+    * Persons
+    * Encounters
+  * API GET endpoints for:
+    * /persons
+    * /persons/:personID
+    * /encounters
+    * /encounters/:encounterID
+* Discuss naming conventions for the API
+* Discuss naming conventions for files
+* Discuss which authentication solution to use
+
+## Resolutions
+
+* All required tickets created
+* The ‘people’ endpoints were renamed to ‘persons’
+* All models should be named singularly, while endpoints are named as plurals
+* The models/routes/controllers files will be named as follows
+  * example.model.ts
+  * example.route.ts
+  * example.controller.ts
+* We will be using Firebase for authentication
+
+
