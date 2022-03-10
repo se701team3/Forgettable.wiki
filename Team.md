@@ -1,6 +1,6 @@
-## List of contributors and contributions made to Forgettable.
+List of contributors and contributions made to Forgettable.
 
-### Initial contributors: Team 3
+Initial contributors: Team 3
 
 |Name|GitHub username|Main Contribution|
 |---|---|---|
@@ -25,7 +25,7 @@
 |Rushaan Dumasia|@rushaan01|Frontend|
 |Louis Chuo|@uoa-lchu090|Frontend|
 
-## Development continued by: Team ?
+Development continued by: Team ?
 
 |Name|GitHub username|Main Contribution|
 |---|---|---|
