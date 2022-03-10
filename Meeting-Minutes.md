@@ -166,4 +166,73 @@ Minute taker: Syon<br>
   * example.controller.ts
 * We will be using Firebase for authentication
 
+# A1 Frontend Meeting 1
+
+Date: 5/03/2022<br>
+Notetaker: Jiaru<br>
+
+## Agenda
+
+* UI Design decisions
+  * Homepage version
+  * Colour scheme
+* CSS
+* Architecture
+  * Pages
+  * Shared components
+
+## Decisions
+
+* Home page version
+  * The team decided that we will have separate pages for persons and encounters, + an additional dashboard page which shows the X most recent people and encounters, with a “view all” button to navigate to the other pages with 
+* Colour scheme
+  * Team voted on colour scheme and decided on Choice 1 (primarily yellow)
+* CSS decision
+  * Team decided to use normal CSS modules
+
+## Architecture initial breakdown
+
+Assigned person will create issues for the respective component/page
+
+* Pages
+  * Sign up (Jiaru)
+  * Sign in (Calvin)
+  * Dashboard (Cameron)
+  * Persons (plural) (Corban)
+  * Create/edit person (Darpan)
+  * Create encounter (Hazel)
+  * Person (Jiayou)
+  * Encounters list (Raina)
+  * Settings (Jiaru)
+* Components
+  * Button (Calvin)
+    * Conditional icon
+    * Dynamic style 
+    * Click handler 
+  * Navbar (Cameron)
+  * PersonCard (Corban)
+    * Displayed on the persons page
+  * Avatar (Darpan)
+    * Dynamic style (size)
+    * Default image?
+  * Encounter card 
+    * Full version (Hazel)
+    * Summary version (Jiayou)
+  * Modal pop up (Raina)
+  * Search bar (Jiaru)
+  * Input field (Calvin)
+    * Can just wrap library component, but with custom styling
+  * This is not a component, but we want a colors.ts file (Cameron)
+
+For each page, the person making the page can create components as they see fit e.g. profile side bar can be a component
+
+## Action points
+
+* Full encounter component now has a delete button instead of an edit button 
+  * Communicate this to backend
+  * DELETE /encounters/:id kinda thing 
+* Everyone make issues for the above pages/components by Tuesday 8th Weekly meeting
+
+
+
 
