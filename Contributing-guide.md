@@ -42,7 +42,7 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 
 ### Before making a pull request
 
-1. Refer to the [coding style guide] to ensure our project remains consistent.
+1. Refer to the [coding style guide](#coding-style-guide) to ensure our project remains consistent.
 2. Update local repository to remain up-to-date with the main repository
 3. Rebase often
 4. If your code requires testing, ensure all tests pass.
@@ -57,11 +57,9 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 6. Every pull request must be reviewed by at least two other people.
 7. Once it is successfully reviewed, it can be merged into the main repository.
 
-# Coding style guide 
+# Coding style guide
 
 * Try to follow the style of the existing code. Look through some existing files to see how variables and functions are named.
 * This project uses eslint. Ensure your code follows these formatting rules. (If you are using VSCode, install the eslint extension and ensure any other formatting extension is disabled)
 * Ensure Component classes start with a capital letter.
 * Each new component should have a dedicated folder. This will contain the main ComponentName.js, ComponentName.module.css, and ComponentName.test.js (if required)
-
-[coding style guide]: #csguide
