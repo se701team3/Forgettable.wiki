@@ -60,3 +60,56 @@ Minute taker: Hazel<br>
 * Make google drive - Syon
 * Find missing person
 * Decide on name - Try think of one by next meeting - Make Poll
+
+# A1 Meeting 2
+
+Date: 5/03/2022<br>
+Absent: Vanshika<br>
+Topic: Project Idea, Team Name finalisation, Sorting out Tasks/Teams<br>
+Minute taker: Seong<br>
+
+## Note
+
+* When we choose a project, we should take into account a project that everyone could have the ability to work on
+
+## Agenda
+
+* Finalise project idea
+    * Go through ideas channel and vote for project ideas:
+    * Song Recommendation Service (Syon)
+    * Name remembering App (Jiaru)
+    * Wordle style App where you do simple daily tasks (Raina)
+    * Pokemon Bank Robbery Game (Jimmy/Darpan)
+    * Assignment Management App (Samuel)
+    * Gym goers meetup app (Adam)
+    * Uni student/Flat budget management app (Joel)
+* Final Project Idea: Name Remembering App
+* Finalise name: Forgettable
+
+## Timeline
+
+* Assignment 1 Due Date: 21 March 12:00AM (17 days)
+  * Set up a scope and get a proportion of the project done which will be picked up by the second group in the last half of the sem
+  * Get everything done by last Friday (18th March)
+
+## Action points
+
+* Functionality brainstorming
+  * What is our MVP and what is our Nice to Haves
+  * Categorise “goal functionalities list” into must haves/nice to haves
+* Tech Stack
+  * MERN stack
+* Roles
+  * Frontend/Backend Roles
+  * People Learning MERN (for first few days)
+  * Set up initial project:
+    * Create React App
+    * Set up the CI/CD
+      * Tests
+      * ESLint/Prettier
+    * API Design
+    * DB Design
+    * Frontend Architecture
+  * Issues and Setup:
+    * Frontend, Backend and UI/UX teams get everything set-up and initial tickets written by Monday 7th March
+
