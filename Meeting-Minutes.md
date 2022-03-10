@@ -113,3 +113,22 @@ Minute taker: Seong<br>
   * Issues and Setup:
     * Frontend, Backend and UI/UX teams get everything set-up and initial tickets written by Monday 7th March
 
+# A1 Backend Meeting 1
+
+Date: 6/03/2022<br>
+Topic: Initial DB Design and Setup<br>
+Minute taker: Seong<br>
+
+## Agenda
+
+* Initial discussion about backend
+
+## Action points
+
+* DB Design
+  * Creating user document
+    * Username and ID
+    * Array of ObjectIDs (of people encountered)
+  * Creating a document of users encountered
+    * User details (Company, Location, social media link, etc...)
+  * Create Initial Tickets
