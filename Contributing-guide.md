@@ -50,7 +50,7 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 ### Pull request
 
 1. Create a pull request to be merged to the main repository.
-2. Ensure a succint, yet descriptive title is included.
+2. Ensure a succinct, yet descriptive title is included.
 3. The description should describe some additional details about the changes made.
 4. Remember to link the pull request to the issue that it fixes e.g. "Fixes #46"
 5. The code must also pass the automated test and build in the CI pipeline
@@ -59,7 +59,7 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 
 # Coding style guide 
 
-* Try to follow the style of the existing code. Look through some existing files to see how variables and funcitons are named.
+* Try to follow the style of the existing code. Look through some existing files to see how variables and functions are named.
 * This project uses eslint. Ensure your code follows these formatting rules. (If you are using VSCode, install the eslint extension and ensure any other formatting extension is disabled)
 * Ensure Component classes start with a capital letter.
 * Each new component should have a dedicated folder. This will contain the main ComponentName.js, ComponentName.module.css, and ComponentName.test.js (if required)
