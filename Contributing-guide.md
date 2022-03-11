@@ -68,17 +68,17 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 # Label guide
 
 Primary custom labels used throughout the project:
-* api
+* api - For api related issues
 * approved - Used to approve issues
-* authentication
-* backend
+* authentication - For authentication related issues
+* backend - Backend related issues
 * component - Related to React components
-* database
-* frontend
-* frontend-page
-* initial
-* search
-* testing
+* database - Database related issues
+* frontend - Frontend related issues
+* frontend-page - Web app page related issues
+* initial - For intial set of issues
+* search - Search related issues
+* testing - Test related issues
 
 Additional labels used
 * bug
