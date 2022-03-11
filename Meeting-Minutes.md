@@ -335,5 +335,95 @@ Absent: Joel<br>
 * Backend
   * Complete assigned tasks
 
+# A1 Frontend Sprint 2 Planning Meeting
+
+Date: 11/03/2022<br>
+Notetaker: Hazel<br>
+Absent: Rushaan<br>
+
+## Agenda
+
+* Around the room  - what you did?
+    * Jiaru: Person card - done, merged, tested
+      * There’s also person card summary, done soon
+    * Calvin: Input
+      * Draft pull request
+      * Hopefully will work through it together today :)
+    * Cameron
+      * Refining theme
+      * Need to do contributing conduct etc. 
+        * Early 2moro morning/technically tonight
+    * Corban: Avatar
+      * Had the avatar, but it wasnt needed so has been doing wiki stuff :)
+      * Haven’t put that into the repo yet
+        * Needs someone to check the contributing guidelines - Cameron will check this.
+        * After dinner.
+    * Darpan: Buttons
+      * Its just the text buttons right now
+      * Merged
+    * Hazel: navbar
+      * Merged
+    * Jiayou: Dialog (Pop up)
+      * Still having trouble, needs a bit of help. Will plan to sort that out :)
+    * Louis: Search Bar
+      * So fancy :0
+      * Wants to know what the functionality for the search bar should do
+        * User behaviour: 
+          * On front page, result link to person. Autocompletion. Embed information into popup.
+            * But for no result, they cant press enter.
+          * On list pages (encounters and people) filter. No autocompletion.
+    * Raina: Working on encounter card full version
+      * About to be merged :)
+    * Rushaan: Working on summary encounter card
+      * Not here, but there are some style changes to be made before merging.
+      * ACTION: Ping, to find out when is he getting it done
+* Status of PRs 
+* How was this sprint, did we get everything done?
+* What’s next?
+  * Issues for this sprint
+  * Who does what?
+  * Who needs help?
+
+## Next sprint planning
+
+Work on pages
+
+* Sign in (Darpan) 
+* Create encounter (Corban - but low pressure sing out if not working out)
+* Settings (Jiayou)
+* Create/edit person (Corban)
+* People (Persons) (Cameron)
+* Encounters list (Raina)
+* Person (Jiaru)
+* Dashboard (Hazel)
+
+Whant DONE means:
+* UI
+* Logic/Endpoint calls
+
+End of sprint: Tuesday
+
+## Action points
+
+* Figure out who is working on your endpoint from the backend and harass them (gently)
+* Dialog Popup Jiayou needs help
+  * Raina will help :)
+* Calvin’s draft pr going up, will need a readover/help
+* Pending merge
+  * Calvin
+  * Corban
+* Catch up with Rushaan (figure out progress, needs help?)
+  * Hazel
+* Assign yourself to relevant issues.
+* Approve some issues that haven’t been approved.
+* Testing
+  * Jest
+  * React testing library
+  * React testing renderer
+
+Next meeting: Tuesday lecture time
+* Hazel can't make it so will post update message instead :)
+
+
 
 
