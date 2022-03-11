@@ -76,7 +76,7 @@ Primary custom labels used throughout the project:
 * database - Database related issues
 * frontend - Frontend related issues
 * frontend-page - Web app page related issues
-* initial - For intial set of issues
+* initial - For initial set of issues
 * search - Search related issues
 * testing - Test related issues
 
