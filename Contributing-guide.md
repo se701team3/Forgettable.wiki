@@ -28,6 +28,7 @@ Be sure to read the READMEs to get a better understanding of the project. Look t
 
 * If you find a problem in our code, or you have an exciting idea for an addition, create a new issue. Be sure to use the provided Issue template. 
 * Ensure you link to the appropriate dependencies when required e.g. Blocks Issue #78.
+* Add the relevant labels. Find more info on the appropriate labels [here](#label-guide).
 * When you have created your issue, tag an appropriate person in the 'Reviewers' section to get it approved.
 * The reviewer will respond with a comment, add the 'approved' label to your issue, and assign you to the issue.
 * Now you are free to start working on it.
@@ -63,3 +64,25 @@ The 'fork and pull' model is used for this project. Once you have an issue assig
 * This project uses eslint. Ensure your code follows these formatting rules. (If you are using VSCode, install the eslint extension and ensure any other formatting extension is disabled)
 * Ensure Component classes start with a capital letter.
 * Each new component should have a dedicated folder. This will contain the main ComponentName.js, ComponentName.module.css, and ComponentName.test.js (if required)
+
+# Label guide
+
+Primary custom labels used throughout the project:
+* api
+* approved - Used to approve issues
+* authentication
+* backend
+* component - Related to React components
+* database
+* frontend
+* frontend-page
+* initial
+* search
+* testing
+
+Additional labels used
+* bug
+* documentation
+* feature
+* set up
+* UI/UX
