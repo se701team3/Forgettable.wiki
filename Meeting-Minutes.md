@@ -424,6 +424,46 @@ End of sprint: Tuesday
 Next meeting: Tuesday lecture time
 * Hazel can't make it so will post update message instead :)
 
+# A1 Backend Sprint 2 Planning Meeting
+
+Date: 11/03/2022<br>
+Notetaker: Hajin<br>
+Absent: <br>
+
+## Agenda
+
+* Progress for sprint 1
+  * A lot of background stuff (testing, repo, firebase, mongodb, models, project structure, api design)
+  * Api (no auth)
+    * POST /persons
+    * GET /persons (no query param)
+    * GET /persons (with query param)
+    * Tested, but might want to do Algolia
+    * GET /encounters (no query param)
+  * **Question to Frontend:** (Adam will ask)
+    * What happens when first login happens to firebase? (get the workflow) 
+    * When to create user
+  * **Test, Auth**
+* Set milestones for sprint 2 (Before the meeting on TUESDAY 7pm)
+  * Main goal: Get all the endpoints working
+  * **Authorisation token - Adam to update on testing this and provide working example for one of the routes**
+  * To do for sprint 2: **make all the endpoints are implemented as outlined**
+  * Hardest one for authentication (probably) - Encounter with specific id - looking through get that encounter out of database, get current user from database, check that user has the id in its list of encounters.
+  * **Prevent conflict:** If you are working on one of the endpoints, make sure you write it in the description that you are working on it
+  * Testing - test should have a token. You can test services, models too.
+* Requirements for PR
+  * Auth, basic functionality with manual testing (postman)
+  * Testing shouldn’t need to concern authentication for now
+  * **Integration test only if we have authentication set up**
+* Discuss blockers/issues
+  * Figuring out how to do **auth & test**
+
+## Action points for Sprint 2
+* Everyone on all the endpoints. To be done (manually tested at least) by next week tuesday meeting
+* Good to have: authorisation should be set up and tested for each routes (Jimmy and Adam will set up an example)
+* To prevent conflict, write your name under description (https://docs.google.com/document/d/1MeariGED4lGISSpuRZGJEPHLWrbdB-767JPwCgzo4us/edit#)
+
+Next meeting: Tuesday whole group meeting
 
 
 
