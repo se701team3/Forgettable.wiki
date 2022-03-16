@@ -465,5 +465,224 @@ Absent: <br>
 
 Next meeting: Tuesday whole group meeting
 
+# A1 Sprint 3 Planning Meeting
+Date: 15/03/2022
+Minutes: Jiaru (Mercury)
+Absent: Joel, Lance, Cameron, Sherman 
+
+Around the room - updates since Friday
+* Jiaru 
+  * Person card small ver 
+  * Person drawer
+  * Encounter drawer
+  * Person page UI
+* Calvin 
+  * Still working on Input
+* Corban 
+  * Create/edit person page - still working on it
+  * Maybe merge tonight?
+* Darpan 
+  * Sign in page
+  * All working now!!! 
+  * Firebase Auth set up 
+  * ./firebase-config.js in chat
+* Hazel 	
+  * Dashboard! 
+  * UI done
+  * Need logic and dialogue
+  * Need to figure out backend APIs
+* Jiayou
+  * Settings page 
+  * UI Done 
+  * Don’t know how to call an API
+  * No delete account
+  * Need to implement logout 
+* Louis
+  * Adding no-autocopmlete to search bar 
+  * Trying to figure out how backend works for this
+* Raina
+  * Encounter details modal 
+  * Helped Jiayou with his component
+  * Working on encounter page - almost done, need API calls and filters
+  * Refactored a thing into a component
+  * Need backend logic
+* Rushaan 
+  * Finished working on encounter card summary component 
+  * Ready for the next task!
+* Adam 
+  * Set up firebase auth 
+  * Updated API endpoints to be more inline with what is needed
+  * Encounter includes title	
+  * Working on GET /users
+* Hajinny :p
+  * Helping other people with middleware 
+  * PUT /encounters/:id
+* Jimmy
+  * Firebase auth
+  * Finished GET /encounters, but
+  * Requries query params for pagination and filtering 
+  * Manually tested, need unit tests
+  * Extra service functions
+* Samantha
+  * DELTE /encounters
+  * DELETE /persons
+  * Waiting for Sherman’s create encounters 
+  * Need unit tests
+* Samuel
+  * GET /encounters/:id
+  * Needs unit test
+* Seong
+  * DELETE /encounters/:id
+  * DELETE /persons/:id
+  * Tested manually, create unit tests
+* Syon 
+  * GET /persons - done
+  * GET /persons/:id - done, no algolia yet, coming soon (™)
+  * POST /persons - PR up, has bug
+* Joel
+  * PUT /persons
+* Sherman
+  * POST /encounter
+  * POST /users
+  * Integration tests
+  * Has unit test (?) for firebase and services 
+
+## Next sprint planning
+### Backend
+* GET /users (Adam)
+  * Writing 
+  * Done tonight 
+* POST /users (Sherman)
+  * Merged!
+* PUT /users/:id 
+* GET /persons/:id (Syon)
+  * Merged! 
+* GET /persons (Syon)
+  * Merged!
+  * Pagination to come
+* POST /persons (Syon)
+  * Under review
+    * Blocked by DELETE /persons
+    * Merged tonight!
+* PUT /persons/:id (Joel)
+  * Under review, has conflict
+  * Merged tonight!
+* DELETE /persons:id (Seong)
+  * Under review
+* GET /encounters/:id (Samuel)
+  * Under review
+  * Merged tonight!
+* GET /enocunters (Jimmy)
+  * Merged!
+  * Need query params and unit tests 
+* POST /encounters/ (Sherman)
+  * Merged! 
+* PUT /encounters/:id (Hajin)
+  * Merged!
+* DELETE /encounters/:id (Sam)
+  * Merged tonight!
+
+### Frontend
+
+* Dashboard (Hazel)
+  * Couple more UI things, then all done
+  * Ask Darpan about user name
+  * Need to GET encounters and persons 
+  * CICD:
+    * Hajin shall do this!
+* Person profile (Jiaru)
+  * UI done
+  * Need API calls 
+  * Encounters list (Raina)
+  * UI Done 
+  * Need API calls
+* People list (Cameron) not here
+  * Doesn’t know how to do it (?)
+  * Was going to look at Raina’s and copy it XD
+  * Raina will take care of him
+* Create/edit person (Corban)
+  * Working on social media logos
+  * Need API calls 
+  * Need testing 
+* Create encounter (Corban)
+  * Have not started 
+  * Rushaan shall do this :)
+* Sign in (Darpan)
+  * All done, and merged!!!
+* API call file
+  * Jiaru will do this
+
+***
+
+* Backend should be able to get all tests written and query param stuff done by Thurs
+* Frontend will try to have things done by Thursday 
+* Hazel wants to talk to Darpan and Louis
+* Joel and Adam will lead documentation. Jimmy and Darpan will help. 
+  * Future issues
+    * Create a “future” tag 
+  * wiki - contribution and 
+  * other misc, readme, 
+  * put up designs, 
+  * APIs formalised, 
+  * model designs
+* There’s **no** video to make 
+
+## Action points
+
+* Jiaru 
+  * Person page 
+  * Maybe Calvin’s component
+* Calvin 
+  * Finish input, unblock Corban
+* Corban 
+  * Finishing create/edit person page 
+* Darpan 
+  * Helping out on documentation 
+  * Helping Hazel with Authentication
+* Hazel 	
+  * Finish dashboard 
+* Jiayou
+  * Finishing settings page 
+* Louis
+  * Hazel will stick around for a conversation
+* Lance
+  * Convo to happen after meeting 
+* Raina
+  * Finishing encounters list page 
+  * Helping Cameron!
+* Rushaan 
+  * Starting/finishing create encounter page 
+* Adam 
+  * Documentation 
+  * Creating issues for date and full name thing, will do it as well :D
+* Hajinny :p
+  * CI/CD (done)
+  * Testing
+  * Helping others if need 
+* Jimmy
+  * Query params (?)
+  * Unit tests
+  * Documentation
+* Samantha
+  * Finish unit tests
+* Samuel
+  * Finish unit tests
+  * Streaming merging process 
+* Seong
+  * Finishing unit tests
+  * Happy to help with other things
+* Syon 
+  * Resolving query params with Jimmy
+  * Unit tests as well
+  * Happy to help with docs or other things 
+* Joel
+  * Documentation 
+  * Finishing PUT person/id
+* Sherman
+  * Update unit tests 
+  * Help with pagination and other things! 
+
+
+
 
 
