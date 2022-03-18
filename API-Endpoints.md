@@ -1,4 +1,4 @@
-# API Endpoints
+# API Endpoint Summary
 
 TODO: Write short description incl. base URL, firebase auth etc.
 
@@ -8,7 +8,7 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ### POST /users
 
 ## Persons
-### GET persons
+### GET /persons
 
 ### GET /persons/:id
 
