@@ -687,7 +687,7 @@ Date: 17/03/2022<br>
 Notetaker: Hazel<br>
 Absent: <br>
 
-## Recap of previous tasks and progress:
+## Recap of previous tasks and progress
 
 * Jiaru 
   * Person page (API calls done, needing tests and update from backend for single person encounters)
