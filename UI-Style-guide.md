@@ -8,3 +8,5 @@ The following files provide detailed information on how to style components and 
 
 [Light Mode Style Guide.pdf](https://github.com/se701team3/Forgettable/files/8222411/Light.Mode.Style.Guide.pdf)
 
+
+
