@@ -17,6 +17,7 @@ The Figma contains information about the following items:
   * Colour Guide
   * High Fidelity Prototype (Light and Dark mode)
   * Action/Event Flow Explanation Graphs
+
 **Note:** Some designs have changed from what is shown in the UI mocks
 
 
