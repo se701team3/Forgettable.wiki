@@ -27,4 +27,4 @@ TODO: Write short description incl. base URL, firebase auth etc.
 
 ### PUT /encounters/:id
 
-### DELETE persons/:id
+### DELETE /encounters/:id
