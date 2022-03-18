@@ -682,7 +682,202 @@ Around the room - updates since Friday
   * Update unit tests 
   * Help with pagination and other things! 
 
+# A1 Sprint 4 Planning Meeting
+Date: 17/03/2022<br>
+Notetaker: Hazel<br>
+Absent: <br>
 
+## Recap of previous tasks and progress:
+
+* Jiaru 
+  * Person page (API calls done, needing tests and update from backend for single person encounters)
+      * Embedded encounters - ETA needs to be tested.
+      * Person endpoint needs to be merged, and then unit test on top of that.
+      * Should be done after this meeting, not long away.
+* Calvin 
+  * Finish input, unblock Corban (Done, merged)
+* Cameron
+  * People/Persons list page (Need to add API calls, page layout/design merged into main)
+* Corban 
+  * Finishing create/edit person page (Done - waiting on input component to be merged, maybe add more tests)
+  * Now input is merged, page to be updated
+* Darpan 
+  * Helping out on documentation 
+  * Helping Hazel with Authentication (Done)
+* Hazel 	
+  * Finish dashboard (In progress)
+    * All the UI done and merged
+    * Just checking data stuff now
+* Jiayou
+  * Finishing settings page (Done, 2 approved)
+    * Bit more work to be done, Raina is adding comments to PR
+* Louis
+  * Hazel will stick around for a conversation (Done and merged)
+  * Conversation to happen after meeting 
+* Raina
+  * Finishing encounters list page (Retrieve encounters API calls done, need to add search API calls and link to create new encounter page)
+  * Helping Cameron
+* Rushaan 
+  * Starting/finishing create encounter page (Finished the UI, haven’t made API calls to create the encounter, waiting on review changes before merging)
+* Adam 
+  * Documentation 
+  * Creating issues for date and full name thing, will do it as well (Merged)
+* Hajin
+  * CI/CD (Done) (PR raised) (Not merged)
+  * Testing for updating encounter (Done) (PR raised) (Not merged)
+    * Someone to look at this please
+  * Helping others if needed (Haven’t really been but feel free to ask!) 
+* Jimmy
+  * Query params (Merged)
+  * Unit tests (Almost done)
+  * Documentation (To be done)
+* Samantha
+  * Finishing unit tests for persons/encounter (In progress)
+* Samuel
+  * Finish unit tests (In progress)
+    * Potentially outdated
+    * Making a PR
+      * To talk about after meeting
+  * Streaming merging process
+* Seong
+  * Fixing encounter/persons endpoint bugs (Done/merged)
+  * Finishing unit tests (In progress)
+* Syon 
+  * Resolving query params with Jimmy (Done/merged)
+  * Unit tests (Need to do)
+    * GET persons/
+    * POST persons/
+  * Empty encounters/persons returns empty array (Done/merged)
+* Joel
+  * Documentation (Need to do)
+  * Finishing PUT person/id (PR merged, needs more unit tests)
+* Sherman
+  * Update unit tests (Done)
+  * Help with pagination and other things (In review)
+    * For every endpoint? Sort of a middleware.
+* Lance
+  * Algolia integration with persons (Done - pull request needs to be reviewed)
+  * Algolia integration with encounters (Not done yet, I heard get encounters got merged so I will do it now)
+  * Algolia sync on update and on delete (Not done yet, will do it when update and delete endpoints are done - will work on it now)
+    * Delete endpoints (Done)
+    * Update endpoints (Done)
+
+## Frontend Authentication
+
+Hazel to push "create user on login" after some debugging
+
+## Documentation with assignments
+
+* Documentation
+  * Need front end README (Darpan)
+    * Darpan in progress with this
+* Update back end README to include new env stuff and service account stuff. (Joel)
+* Update the main README (Calvin)
+  * With description/reasoning behind app
+* Wiki
+  * Contributions (everyone)
+    * Google Docs first, then transferred to Wiki
+  * Endpoints (Syon, Hajin, Joel, Jimmy)
+  * Model designs (data) (Joel, Jimmy)
+  * Design UI (Darpan)
+    * Link to Figma
+    * Link to UI folder
+    * A note to say designs have changed a bit
+  * Meeting minutes(Calvin)
+* Issues for future work (Louis)
+  * Taken from tech debt (chore tasks included)
+  * Taken from our brainstorming session
+
+## Presentation Planning
+
+* Volunteers:
+  * Joel
+  * Jiaru
+  * Raina
+  * Adam
+  * Jimmy
+  * Fallback: Hajin, Rushaan
+* To be sorted on Sunday 20 March
+
+## Chore Tasks
+
+* To be completed once development has slowed/finished
+  * Convert Front End Suite to JavaScript
+  * Dark mode colour references to be edited for each page.
+
+## Development Tasks to complete
+
+* Jiaru 
+  * Finish Person page (Needing tests and update from backend for single person encounters)
+    * Embedded encounters - ETA needs to be tested.
+      * Person endpoint needs to be merged, and then unit test on top of that.
+      * Should be done after this meeting, not long away.
+* Cameron
+  * Finish People/Persons list page, Need to add API calls.
+* Corban 
+  * Finishing create/edit person page 
+    * API calls to be tested [need help?]
+    * Now input is merged to be updated to include component
+* Hazel 	
+  * Finish dashboard (In progress)
+    * All the UI done and merged
+    * Just checking data stuff now
+  * Testing Auth flow
+* Jiayou
+  * Finishing settings page (Done, 2 approved)
+    * Bit more work to be done, Raina is adding comments to PR
+* Raina
+  * Finishing encounters list page (Retrieve encounters API calls done, need to add search API calls and link to create new encounter page)
+* Rushaan 
+  * Starting/finishing create encounter page (Finished the UI, haven’t made API calls to create the encounter, waiting on review changes before merging)
+* Adam 
+  * Updating that endpoint - discussed in meeting.
+* Hajin
+  * Waiting for PR review: Testing for updating encounter (Done) (PR raised) (Not merged)
+    * Someone to look at this please
+* Jimmy
+  * Unit tests (Almost done)
+  * Potentially updating endpoint - discussed in meeting.
+* Samantha
+  * Finishing unit tests for persons/encounter (In progress)
+* Samuel
+  * Finish unit tests (In progress)
+    * Potentially outdated
+    * Making a PR
+      * To talk about after meeting
+* Seong
+  * Finishing unit tests (In progress)
+* Syon 
+  * Unit tests (Need to do)
+    * GET persons/
+    * POST persons/
+* Joel
+  * Finishing PUT person/id (Needs more unit tests)
+* Sherman
+  * Help with pagination and other things (In review)
+    * For every endpoint? Sort of a middleware.
+* Lance
+  * Algolia integration with persons (Done - pull request needs to be reviewed)
+  * Algolia integration with encounters (Not done yet, I heard get encounters got merged so I will do it now) - PR made
+  * Algolia sync on update and on delete (Not done yet, will do it when update and delete endpoints are done - will work on it now) - PR made
+
+## Action Points
+
+* Add all instructors/TA’s (Darpan)
+  * James: jtiz003
+  * Adam: dagea
+  * Luman: lwan353
+* Figure out how to embed encounters in a person (Adam + TBD)
+  * After meeting: backend person who did util for adding an encounter to talk to Adam.
+* Route create: /encounter/create (Rushaan)
+* Create Contributions table Google Doc (Hazel)
+* Presentation group to figure out when they are meeting on Sunday 20 March
+  * Joel to do presentation stuff
+* Documentation tasks to be completed by assigned people (See "Documentation with assignments" section)
+* Once you are finished with your individual task, talk to Louis about where you can help with the issues write up.
+* On Friday before 7pm please post an update about where you are at.
+  * Flag any discussions you need to have or issues you have encountered.
+  * Give an ETA to when your task will be finished.
 
 
 
