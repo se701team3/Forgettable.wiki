@@ -21,6 +21,11 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ## Encounters
 | Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
 | --- | --- | --- | --- | --- | --- | 
+| `GET /api/encounters` | --- | --- | --- | --- | --- |
+| `GET /api/encounters/:id` | --- | --- | --- | --- | --- |
+| `POST /api/encounters` | --- | --- | --- | --- | --- |
+| `PUT /api/encounters/:id` | --- | --- | --- | --- | --- |
+| `DELETE /api/ecounters/:id` | Deletes one Encounter associated with an authenticated User | Encounter's ID | Firebase token | n/a | `200 OK` if successful, `401 UNAUTHORIZED` if a user is not logged in or does not exist in the database, `409 CONFLICT` if there is some inconsistency in the database so User or Persons could not be updated, `404 NOT FOUND` if this Person is not associated with the logged-in User |
 
 ### GET /encounters
 
@@ -29,5 +34,3 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ### POST /encounters
 
 ### PUT /encounters/:id
-
-### DELETE /encounters/:id
