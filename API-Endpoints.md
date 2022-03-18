@@ -12,9 +12,9 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ## Persons
 | Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
 | --- | --- | --- | --- | --- | --- | 
-| `GET /api/persons` | Get all Persons associated with an authenticated User, can filter with the `term` param | N/A | firebase token | `{ term: string }` |`200 OK` if success, with `Array[{ _id: ObjectId, first_name: string, last_name: string, birthday: Date, gender: string, location: string, first_met: Date, how_we_met: string, interests: string[], organisation: string, social_media: Map<string>, image: base64-image, encounters: ObjectId[], time_updated: Date }]`<br>`401 Unauthorized` If User not authenticated<br>`404 Not Found` If User not found |
-| `GET /api/persons/:id` | Get one Person associated with an authenticated User | id | firebase token | N/A |`200 OK` if success, with `{ _id: ObjectId, first_name: string, last_name: string, birthday: Date, gender: string, location: string, first_met: Date, how_we_met: string, interests: string[], organisation: string, social_media: Map<string>, image: base64-image, encounters: Array[{ ... persons: { _id: ObjectID, first_name: string, last_name: string, image: Buffer }], time_updated: Date }`<br>`401 Unauthorized` If User not authenticated<br>`404 Not Found` If User not found |
-| `POST /api/persons` | Create one Person and associate it with the given User | N/A | firebase token | `{first_name: string, last_name: string, birthday?: Date, gender?: string, location?: string, first_met?: Date, how_we_met?: string, interests?: string[], organisation?: string, social_media?: Map<string>, image?: base64-image, encounters?: ObjectID[], time_updated: Date }, time_updated: Date }` | `200 OK` if success, with `{ _id: ObjectId, first_name: string, last_name: string, birthday: Date, gender: string, location: string, first_met: Date, how_we_met: string, interests: string[], organisation: string, social_media: Map<string>, image: base64-image, encounters: ObjectID[] `<br>`400 Bad Request` If Person could not be created<br>`409 Conflict` If Person could not be stored in the User |
+| `GET /api/persons/` | Get all Persons associated with an authenticated User, can filter with the `term` param | id | firebase token | `{ term: string }` |`200 OK` if success, with ![response2](https://user-images.githubusercontent.com/57572181/158990992-91bbb693-fef6-4937-86f0-73ec8aa19bb2.png) <br>`401 Unauthorized` If User not authenticated<br>`404 Not Found` If User not found |
+| `GET /api/persons/:id` | Get one Person associated with an authenticated User | id | firebase token | N/A |`200 OK` if success, with ![response](https://user-images.githubusercontent.com/57572181/158991090-7027811f-ed58-46a7-85da-955879bc1199.png)<br>`401 Unauthorized` If User not authenticated<br>`404 Not Found` If User not found |
+| `POST /api/persons` | Create one Person and associate it with the given User | N/A | firebase token | ![request](https://user-images.githubusercontent.com/57572181/158991441-9b8ecdd2-e0dc-4255-a8d9-d7842398d798.png) | `200 OK` if success, with ![response](https://user-images.githubusercontent.com/57572181/158991090-7027811f-ed58-46a7-85da-955879bc1199.png)<br>`400 Bad Request`If Person could not be created<br>`409 Conflict`If Person could not be stored in the User |
 
 ### PUT /persons/:id
 
@@ -31,6 +31,5 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ### POST /encounters
 
 ### PUT /encounters/:id
-
 
 ### DELETE /encounters/:id
