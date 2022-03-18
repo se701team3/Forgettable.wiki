@@ -10,6 +10,9 @@ TODO: Write short description incl. base URL, firebase auth etc.
 
 
 ## Persons
+| Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
+| --- | --- | --- | --- | --- | --- | 
+
 ### GET /persons
 
 ### GET /persons/:id
@@ -21,6 +24,9 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ### DELETE /persons/:id
 
 ## Encounters
+| Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
+| --- | --- | --- | --- | --- | --- | 
+
 ### GET /encounters
 
 ### GET /encounters/:id
