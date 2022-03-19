@@ -21,7 +21,7 @@ TODO: Write short description incl. base URL, firebase auth etc.
 ## Encounters
 | Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
 | --- | --- | --- | --- | --- | --- | 
-| `GET /api/encounters` | --- | --- | --- | --- | --- |
+| `GET /api/encounters` | Get all Encounters associated with an authenticated User, can filter with the `term` param | n/a | Firebase token | `{ term: string }` | `200 OK` if success, with |
 | `GET /api/encounters/:id` | --- | --- | --- | --- | --- |
 | `POST /api/encounters` | --- | --- | --- | --- | --- |
 | `PUT /api/encounters/:id` | --- | --- | --- | --- | --- |
