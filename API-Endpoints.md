@@ -23,7 +23,7 @@ TODO: Write short description incl. base URL, firebase auth etc.
 | --- | --- | --- | --- | --- | --- | 
 | `GET /api/encounters` | Get all Encounters associated with an authenticated User, can filter with the `term` param | N/A | Firebase token | `{ term: string }` | `200 OK` if success, with |
 | `GET /api/encounters/:id` | Get one Encounter associated with an authenticated User | Encounter ID | Firebase token | N/A | `200 OK` if success, with ![response](https://user-images.githubusercontent.com/68952466/159108365-bc851b04-ff39-40f3-9ba9-740c3b72591c.png)<br>`401 UNAUTHORIZED` If User not authenticated<br>`404 NOT FOUND` If Encounter with this ID not found |
-| `POST /api/encounters` | --- | --- | --- | --- | --- |
+| `POST /api/encounters` | Create one Encounter and associate it with the given User | N/A | Firebase token | ![request](https://user-images.githubusercontent.com/68952466/159108682-e0050458-7b0b-4aaa-9116-ca732fa02692.png) | `201 CREATED` if successful, with ![response](https://user-images.githubusercontent.com/68952466/159108777-7dab816b-932a-4bcb-b14d-c82af42e3092.png)<br>`400 Bad Request` If Encounter could not be created<br>`409 Conflict` If Encounter could not be stored in the User |
 | `PUT /api/encounters/:id` | --- | --- | --- | --- | --- |
 | `DELETE /api/ecounters/:id` | Deletes one Encounter associated with an authenticated User | Encounter's ID | Firebase token | N/A | `200 OK` if successful, `401 UNAUTHORIZED` if a user is not logged in or does not exist in the database, `409 CONFLICT` if there is some inconsistency in the database so User or Persons could not be updated, `404 NOT FOUND` if this Person is not associated with the logged-in User |
 
