@@ -1,6 +1,12 @@
 # API Endpoint Summary
 
-TODO: Write short description incl. base URL, firebase auth etc.
+## Base URL
+The API can be accessed using this URL, in combination with any of the routes in the provided tables.  
+The `<PORT>` value should be defined in your backend .env file.  
+  
+`http://localhost:<PORT>`  
+
+Most of the routes require a firebase token for access.
 
 ## Users
 | Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
