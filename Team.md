@@ -306,6 +306,7 @@ Detailed Contribution Breakdown:
 <li>POST /users implementation and testing</li>
 <li>POST /encounters implementation and testing</li>
 <li>Pagination middleware for all API endpoints</li>
+<li>PR reviews</li>
 </ul></td>
   </tr>
   <tr>
