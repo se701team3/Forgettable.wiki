@@ -5,7 +5,7 @@ The Basics:
 * [Contributing Guidelines](https://github.com/se701team3/Forgettable/wiki/Contributing-guide)
 
 The Team:
-* [Team](https://github.com/se701team3/Forgettable/wiki/Team)
+* [Team & Contributions](https://github.com/se701team3/Forgettable/wiki/Team)
 * [Minutes](https://github.com/se701team3/Forgettable/wiki/Meeting-Minutes)
 * [Future Work](https://github.com/se701team3/Forgettable/wiki/Future-Work)
 
