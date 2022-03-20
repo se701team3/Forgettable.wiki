@@ -15,7 +15,7 @@ Initial contributors: Team 3
 |Samuel liu|@sliu929|Backend|
 |Samantha Jermyn|@UoA-sjer215|Backend|
 |Cameron Holman|@lusicle|UI|
-|Raina Song|@rainasong|UI|
+|Raina Song|@rainasong|UI, Frontend|
 |Corban Draper|@cdra334|Frontend|
 |Calvin Kart|@ckar364|Frontend|
 |Darpan Kapadia|@dkap937-209|Frontend|
@@ -167,13 +167,23 @@ Detailed Contribution Breakdown:
     <td class="tg-0pky">Raina</td>
     <td class="tg-0pky"></td>
     <td class="tg-0pky"><ul>
-<li>UI design and style guides</li>
+<li>Low/High fidelity UI design</li>
+<li>Light/Dark mode UI and components style guides</li>
+<li>Logo and all frontend assets design</li>
 <li>Encounter Card full component</li>
 <li>Custom Modal component</li>
 <li>Encounter details modal component</li>
 <li>Custom avatar components</li>
 <li>Encounters list page</li>
-<li>Create/Edit page fixing</li>
+<li>Create/Edit page revamp</li>
+<li>Homepage revamp</li>
+<li>Settings page (fix)</li>
+<li>Routings (fix)</li>
+<li>Search bar component (fix)</li>
+<li>Global page and components styling revamp</li>
+<li>Dark mode styling revamp</li>
+<li>Frontend bugs fixing</li>
+<li>Frontend testing (snapshot, mock, integration tests)</li>
 <li>PR reviews</li>
 <li>Issue writing</li>
 </ul></td>
