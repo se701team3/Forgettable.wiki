@@ -49,3 +49,261 @@ Development continued by: Team ?
 ||||
 ||||
 ||||
+
+-----
+
+Detailed Contribution:
+
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">Name</th>
+    <th class="tg-0pky">UPI</th>
+    <th class="tg-0pky">Contribution</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">Jiaru (Mercury)</td>
+    <td class="tg-0pky">jlin296</td>
+    <td class="tg-0pky"><ul>
+<li>Team management/admin</li>
+<li>PersonCard component</li>
+<li>PersonCardSummary component</li>
+<li>Repo set up </li>
+<li>ESLint + ESLint integrations set up </li>
+<li>PersonDrawer component</li>
+<li>EncounterDrawer component</li>
+<li>All frontend API function calls</li>
+<li>EncounterCardSummary (fix)</li>
+<li>PageRouter </li>
+<li>Frontend authentication </li>
+<li>AuthContext </li>
+<li>PersonPage page</li>
+<li>PersonsListPage page</li>
+<li>LogInPage page</li>
+<li>Settings page (fix)</li>
+<li>Loading screen component</li>
+<li>404 NotFound page</li>
+<li>Issue writing</li>
+<li>PR reviews</li>
+<li>Presentation</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Calvin</td>
+    <td class="tg-0pky">ckar364</td>
+    <td class="tg-0pky"><ul>
+<li>Input Field Component</li>
+<li>Documentation (README and Wiki)</li>
+<li>Issue Writing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Cameron</td>
+    <td class="tg-0pky">chol840</td>
+    <td class="tg-0pky"><ul>
+<li>PersonsListPage page</li>
+<li>Issue creation</li>
+<li>PR Reviews</li>
+<li>UI/UX Design :)</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Corban</td>
+    <td class="tg-0pky">cdra334</td>
+    <td class="tg-0pky"><ul>
+<li>Create/Edit Person page</li>
+<li>PR reviews</li>
+<li>Issue writing</li>
+<li>Wiki</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Darpan</td>
+    <td class="tg-0pky">dkap937</td>
+    <td class="tg-0pky"><ul>
+<li>Button Component</li>
+<li>Wiki</li>
+<li>Frontend Readme</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Hazel</td>
+    <td class="tg-0pky">hwil965</td>
+    <td class="tg-0pky"><ul>
+<li>NavBar component</li>
+<li>IconButton component</li>
+<li>Page routing</li>
+<li>Home page</li>
+<li>Front end auth</li>
+<li>Meeting + general organisation</li>
+<li>PR reviews</li>
+<li>Issue writing</li>
+<li>Create Encounter page</li>
+<li>General App Fixing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Jiayou</td>
+    <td class="tg-0pky">jyao244</td>
+    <td class="tg-0pky"><ul>
+<li>Dialog component</li>
+<li>Settings page</li>
+<li>PR reviews</li>
+<li>Issue writing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Louis</td>
+    <td class="tg-0pky">lchu090</td>
+    <td class="tg-0pky"><ul>
+<li>Search Bar Component</li>
+<li>PR Reviews</li>
+<li>Future Issue Writing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Raina</td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"><ul>
+<li>UI design and style guides</li>
+<li>Encounter Card full component</li>
+<li>Custom Modal component</li>
+<li>Encounter details modal component</li>
+<li>Custom avatar components</li>
+<li>Encounters list page</li>
+<li>Create/Edit page fixing</li>
+<li>PR reviews</li>
+<li>Issue writing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Rushaan</td>
+    <td class="tg-0pky">rdum464</td>
+    <td class="tg-0pky"><ul>
+<li>Encounter Card summary component</li>
+<li>PR reviews</li>
+<li>Create Encounter page</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Adam</td>
+    <td class="tg-0pky">awie660</td>
+    <td class="tg-0pky"><ul>
+<li>MongoDB setup</li>
+<li>Firebase Project Setup</li>
+<li>Backend API design</li>
+<li>Mongoose data model design</li>
+<li>User data model implementation</li>
+<li>Firebase config setup</li>
+<li>Api authentication middleware</li>
+<li>GET /users endpoint implementation and testing</li>
+<li>Model updates</li>
+<li>Backend setup readme additions</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Hajin</td>
+    <td class="tg-0pky">hkim532</td>
+    <td class="tg-0pky"><ul>
+<li>Initialise Typescript backend repository with model/route/controller/service architecture</li>
+<li>Linking application to mongodb</li>
+<li>Set up Lint</li>
+<li>Set up CI with Github Action for both FE/BE</li>
+<li>MongoDB memory server / supertest set up for integration testing</li>
+<li>Implementation & Integration tests for PUT /encounters/:id</li>
+<li>Middlewares set up for logger and authentication</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Jimmy</td>
+    <td class="tg-0pky">swan825</td>
+    <td class="tg-0pky"><ul>
+<li>Backend API design</li>
+<li>Auth token generation setup</li>
+<li>API authentication middleware</li>
+<li>Auth related service implementation</li>
+<li>Implementation & Integration tests for GET /encounters endpoint</li>
+<li>Encounter service integration tests</li>
+<li>Documentation</li>
+<li>Presentation</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Samantha</td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"><ul>
+<li>Database design </li>
+<li>DELETE encounter/:id implementation and testing</li>
+<li>DELETE person/:id implementation and testing</li>
+<li>Future issues</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Samuel</td>
+    <td class="tg-0pky">sliu929</td>
+    <td class="tg-0pky"><ul>
+<li>Database design</li>
+<li>Mongoose encounter model implementation</li>
+<li>Create initial test files</li>
+<li>GET encounters/:id implementation and testing</li>
+<li>PR reviews</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Seong</td>
+    <td class="tg-0pky">sher812</td>
+    <td class="tg-0pky"><ul>
+<li>Database design</li>
+<li>DELETE encounter/:id implementation and testing</li>
+<li>DELETE person/:id implementation and testing</li>
+<li>PR reviews</li>
+<li>Future Issues</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Syon</td>
+    <td class="tg-0pky">sdiv877</td>
+    <td class="tg-0pky"><ul>
+<li>Mongoose person model implementation</li>
+<li>GET persons/ implementation and testing</li>
+<li>GET persons/:id implementation and testing</li>
+<li>POST persons/ implementation and testing</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Joel</td>
+    <td class="tg-0pky"></td>
+    <td class="tg-0pky"><ul>
+<li>Backend API design</li>
+<li>PUT /persons/:id implementation and testing</li>
+<li>DELETE encounter/:id status code fixes</li>
+<li>DELETE person/:id status code fixes</li>
+<li>Linting fixes in codebase</li>
+<li>PR Reviews</li>
+<li>Wiki</li>
+<li>Presentation</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Sherman</td>
+    <td class="tg-0pky">schi314</td>
+    <td class="tg-0pky"><ul>
+<li>Backend API design</li>
+<li>Initial test setup for backend integration and unit tests</li>
+<li>POST /users implementation and testing</li>
+<li>POST /encounters implementation and testing</li>
+<li>Pagination middleware for all API endpoints</li>
+</ul></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Lance</td>
+    <td class="tg-0pky">ldel510</td>
+    <td class="tg-0pky"><ul>
+<li>Database design</li>
+<li>Algolia search integration</li>
+</ul></td>
+  </tr>
+</tbody>
+</table>
