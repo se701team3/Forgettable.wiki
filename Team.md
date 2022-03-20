@@ -126,6 +126,7 @@ Detailed Contribution Breakdown:
 <li>Button Component</li>
 <li>Wiki</li>
 <li>Frontend Readme</li>
+<li>PR Reviews</li>
 </ul></td>
   </tr>
   <tr>
