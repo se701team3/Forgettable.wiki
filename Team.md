@@ -52,7 +52,7 @@ Development continued by: Team ?
 
 -----
 
-Detailed Contribution:
+Detailed Contribution Breakdown:
 
 <table class="tg">
 <thead>
