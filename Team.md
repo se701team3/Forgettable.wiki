@@ -166,7 +166,7 @@ Detailed Contribution Breakdown:
   </tr>
   <tr>
     <td class="tg-0pky">Raina</td>
-    <td class="tg-0pky"></td>
+    <td class="tg-0pky">yson590</td>
     <td class="tg-0pky"><ul>
 <li>Low/High fidelity UI design</li>
 <li>Light/Dark mode UI and components style guides</li>
