@@ -33,3 +33,8 @@ Most of the routes require a firebase token for access.
 | `PUT /api/encounters/:id` | Update one Encounter in the db using an ObjectId (string) | Encounter's ID | Firebase token | `{date:? Date, time_upated: Date, location?: string, description?: string, persons?: [ObjectId]}` | `204 No Content` if successful, `400 Bad Request` if supplied request payload is invalid, `401 Unauthorized` if unauthorised|
 | `DELETE /api/ecounters/:id` | Deletes one Encounter associated with an authenticated User | Encounter's ID | Firebase token | N/A | `200 OK` if successful, `401 UNAUTHORIZED` if a user is not logged in or does not exist in the database, `409 CONFLICT` if there is some inconsistency in the database so User or Persons could not be updated, `404 NOT FOUND` if this Person is not associated with the logged-in User |
 
+## Birthdays
+| Route | Description | Path Parameter | Request Header | Request Payload | Response Payload |
+| --- | --- | --- | --- | --- | --- | 
+| `GET /api/birthdays` | Get list of all person objects whose birthdays are within 3 months of todays date | N/A | firebase token | N/A |`200 OK` if success, with ![response2](https://user-images.githubusercontent.com/57572181/158990992-91bbb693-fef6-4937-86f0-73ec8aa19bb2.png) <br>`401 UNAUTHORIZED` If User not authenticated |
+
