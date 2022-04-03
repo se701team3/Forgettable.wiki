@@ -29,7 +29,7 @@ Development continued by: Team 2
 
 |Name|GitHub username|Main Contribution|
 |---|---|---|
-|Henry Mitchell-Hibbert|hmit106|Team 4|
+|Henry Mitchell-Hibbert|hmit106|Sub-Team 4|
 ||||
 ||||
 ||||
@@ -52,7 +52,7 @@ Development continued by: Team 2
 
 -----
 
-Detailed Contribution Breakdown:
+Team 3 Detailed Contribution Breakdown:
 
 <table class="tg">
 <thead>
@@ -317,5 +317,30 @@ Detailed Contribution Breakdown:
 <li>Algolia search integration</li>
 </ul></td>
   </tr>
+</tbody>
+</table>
+
+-----
+
+Team 2 Detailed Contribution Breakdown:
+
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">Name</th>
+    <th class="tg-0pky">UPI</th>
+    <th class="tg-0pky">Contribution</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">Henry</td>
+    <td class="tg-0pky">hmit106</td>
+    <td class="tg-0pky"><ul>
+<li>Team management/admin</li>
+<li>Encounter Location Autocomplete</li>
+<li>Demo</li>
+</ul></td>
+</tr>
 </tbody>
 </table>
