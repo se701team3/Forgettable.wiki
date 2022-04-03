@@ -36,7 +36,7 @@ Development continued by: Team 2
 |Bruce Zeng|@BruceZeng1|1|
 |Brendon Joe|@BraveNewWord|2|
 |Henry Man|@henrym25|2|
-||||
+|Jack Chu|@bikkku|2|
 ||||
 ||||
 ||||
