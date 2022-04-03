@@ -25,11 +25,11 @@ Initial contributors: Team 3
 |Rushaan Dumasia|@rushaan01|Frontend|
 |Louis Chuo|@uoa-lchu090|Frontend|
 
-Development continued by: Team ?
+Development continued by: Team 2
 
 |Name|GitHub username|Main Contribution|
 |---|---|---|
-||||
+|Henry Mitchell-Hibbert|hmit106|Team 4|
 ||||
 ||||
 ||||
