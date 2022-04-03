@@ -366,7 +366,7 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">Bruce Zeng</td>
     <td class="tg-0pky">bzen965</td>
     <td class="tg-0pky"><ul>
-<li>Added goal setting feature frontend</li> 
+<li>Add goal setting feature frontend</li> 
 </ul></td>
 </tr>
 </tbody>
