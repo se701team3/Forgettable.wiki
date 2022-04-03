@@ -29,7 +29,7 @@ Development continued by: Team 2
 
 |Name|GitHub username|Main Contribution|
 |---|---|---|
-|Henry Mitchell-Hibbert|hmit106|Sub-Team 4|
+|Henry Mitchell-Hibbert|@hmit106|Sub-Team 4|
 ||||
 ||||
 ||||
