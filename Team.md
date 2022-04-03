@@ -31,7 +31,7 @@ Development continued by: Team 2
 |---|---|---|
 |Henry Mitchell-Hibbert|@hmit106|Sub-Team 4|
 |Bill Song|@Billsong19|Sub-Team 4|
-||||
+|Ziming Wang|@zwan70w|Sub-Team 4|
 ||||
 ||||
 ||||
