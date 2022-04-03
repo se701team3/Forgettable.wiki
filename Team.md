@@ -43,6 +43,7 @@ Development continued by: Team 2
 |Aaron Song|@asok3781|1|
 |Andy Kweon|@skwe902|3|
 |Jiaqi Li|@JL-2644|2|
+|Mazen Darwish|@mdar365, @MazenDar|3|
 ||||
 ||||
 ||||
@@ -418,6 +419,13 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky"><ul>
 <li>Frontend and backend for new pruning feature for Encounters.</li> 
 <li>Set up TTL for Encounters that haven't been modified for a year</li> 
+</tr>
+<tr>
+    <td class="tg-0pky">Mazen Darwish</td>
+    <td class="tg-0pky">mdar365</td>
+    <td class="tg-0pky"><ul>
+<li>Added importance level as an attribute in the persons model.</li> 
+<li>Fixing bugs in company model front-end</li> 
 </tr>
 </tbody>
 </table>
