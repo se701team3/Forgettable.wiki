@@ -40,7 +40,7 @@ Development continued by: Team 2
 |Jack Chu|@bikkku|2|
 |Dylan Jung|@dj5822|4|
 |Aaron Song|@asok3781|1|
-||||
+|Andy Kweon|@skwe902|3|
 ||||
 ||||
 ||||
@@ -396,6 +396,13 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">ason720</td>
     <td class="tg-0pky"><ul>
 <li>Front-end UI components for birthday reminders</li> 
+</ul></td>
+</tr>
+<tr>
+    <td class="tg-0pky">Andy Kweon</td>
+    <td class="tg-0pky">skwe902</td>
+    <td class="tg-0pky"><ul>
+<li>Front-end feature to display company info</li> 
 </ul></td>
 </tr>
 </tbody>
