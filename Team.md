@@ -44,7 +44,7 @@ Development continued by: Team 2
 |Andy Kweon|@skwe902|3|
 |Jiaqi Li|@JL-2644|2|
 |Mazen Darwish|@mdar365, @MazenDar|3|
-||||
+|Jack Morrow-Zhang|@jmor528|3|
 ||||
 ||||
 ||||
@@ -426,6 +426,12 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky"><ul>
 <li>Added importance level as an attribute in the persons model.</li> 
 <li>Fixing bugs in company model front-end</li> 
+</tr>
+<tr>
+    <td class="tg-0pky">Jack Morrow-Zhang</td>
+    <td class="tg-0pky">jmor528</td>
+    <td class="tg-0pky"><ul>
+<li>Backend service, endpoints and testing for company feature</li> 
 </tr>
 </tbody>
 </table>
