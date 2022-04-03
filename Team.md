@@ -38,7 +38,7 @@ Development continued by: Team 2
 |Brendon Joe|@BraveNewWord|2|
 |Henry Man|@henrym25|2|
 |Jack Chu|@bikkku|2|
-||||
+|Dylan Jung|@dj5822|4|
 ||||
 ||||
 ||||
@@ -381,6 +381,14 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">henrym25</td>
     <td class="tg-0pky"><ul>
 <li>Front-end UI components for person labelling</li> 
+</ul></td>
+</tr>
+
+<tr>
+    <td class="tg-0pky">Dylan Jung</td>
+    <td class="tg-0pky">djun692</td>
+    <td class="tg-0pky"><ul>
+<li>Added Search filters</li> 
 </ul></td>
 </tr>
 </tbody>
