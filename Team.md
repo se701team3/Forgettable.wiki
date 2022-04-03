@@ -425,6 +425,7 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">mdar365</td>
     <td class="tg-0pky"><ul>
 <li>Added importance level as an attribute in the persons model.</li> 
+<li>Created importance level enum.</li> 
 <li>Fixing bugs in company model front-end</li> 
 </tr>
 <tr>
