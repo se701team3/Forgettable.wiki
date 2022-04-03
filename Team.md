@@ -41,7 +41,7 @@ Development continued by: Team 2
 |Dylan Jung|@dj5822|4|
 |Aaron Song|@asok3781|1|
 |Andy Kweon|@skwe902|3|
-||||
+|Jiaqi Li|@JL-2644|2|
 ||||
 ||||
 ||||
@@ -405,5 +405,11 @@ Team 2 Detailed Contribution Breakdown:
 <li>Front-end feature to display company info</li> 
 </ul></td>
 </tr>
+<tr>
+    <td class="tg-0pky">Jiaqi Li</td>
+    <td class="tg-0pky">jli280</td>
+    <td class="tg-0pky"><ul>
+<li>Updated the time_updated property on PUT endpoints</li> 
+<li>Backend for person labelling (updating person model and adding a new endpoint)</li> 
 </tbody>
 </table>
