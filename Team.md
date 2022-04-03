@@ -353,5 +353,14 @@ Team 2 Detailed Contribution Breakdown:
 <li>Streaks to tracks the frequency of  the encounters</li> 
 </ul></td>
 </tr>
+
+<tr>
+    <td class="tg-0pky">James Coppard</td>
+    <td class="tg-0pky">jcop589</td>
+    <td class="tg-0pky"><ul>
+<li>Add validation to encounters for future dates</li> 
+</ul></td>
+</tr>
+
 </tbody>
 </table>
