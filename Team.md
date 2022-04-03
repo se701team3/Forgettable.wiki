@@ -34,7 +34,7 @@ Development continued by: Team 2
 |Ziming Wang|@zwan70w|4|
 |James Coppard|@nzbasic|1|
 |Bruce Zeng|@BruceZeng1|1|
-||||
+|Brendon Joe|@BraveNewWord|2|
 ||||
 ||||
 ||||
@@ -367,6 +367,12 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">bzen965</td>
     <td class="tg-0pky"><ul>
 <li>Add goal setting feature frontend</li> 
+
+<tr>
+    <td class="tg-0pky">Brendon Joe</td>
+    <td class="tg-0pky">bjoe322</td>
+    <td class="tg-0pky"><ul>
+<li>Fixes to delete person modal</li> 
 </ul></td>
 </tr>
 </tbody>
