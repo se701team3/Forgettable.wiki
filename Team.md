@@ -45,7 +45,7 @@ Development continued by: Team 2
 |Jiaqi Li|@JL-2644|2|
 |Mazen Darwish|@mdar365, @MazenDar|3|
 |Jack Morrow-Zhang|@jmor528|3|
-||||
+|Harris Tomy|@htom380|3|
 ||||
 ||||
 ||||
