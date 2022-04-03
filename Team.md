@@ -30,7 +30,7 @@ Development continued by: Team 2
 |Name|GitHub username|Main Contribution|
 |---|---|---|
 |Henry Mitchell-Hibbert|@hmit106|Sub-Team 4|
-||||
+|Bill Song|@Billsong19|Sub-Team 4|
 ||||
 ||||
 ||||
@@ -340,6 +340,11 @@ Team 2 Detailed Contribution Breakdown:
 <li>Team management/admin</li>
 <li>Encounter Location Autocomplete</li>
 <li>Demo</li>
+<tr>
+    <td class="tg-0pky">Bill</td>
+    <td class="tg-0pky">bson566</td>
+    <td class="tg-0pky"><ul>
+<li>Gender drop-down box when creating person entry</li>
 </ul></td>
 </tr>
 </tbody>
