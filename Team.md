@@ -34,6 +34,7 @@ Development continued by: Team 2
 |Ziming Wang|@zwan70w|4|
 |James Coppard|@nzbasic|1|
 |Bruce Zeng|@BruceZeng1|1|
+|Whan Jung|@wjun856|1|
 |Brendon Joe|@BraveNewWord|2|
 |Henry Man|@henrym25|2|
 |Jack Chu|@bikkku|2|
