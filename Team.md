@@ -38,11 +38,11 @@ Development continued by: Team 2
 |Brendon Joe|@BraveNewWord|2|
 |Henry Man|@henrym25|2|
 |Jack Chu|@bikkku|2|
+|Sean Kim|@seanhogunkim|3|
 |Dylan Jung|@dj5822|4|
 |Aaron Song|@asok3781|1|
 |Andy Kweon|@skwe902|3|
 |Jiaqi Li|@JL-2644|2|
-||||
 ||||
 ||||
 ||||
@@ -410,6 +410,14 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">jli280</td>
     <td class="tg-0pky"><ul>
 <li>Updated the time_updated property on PUT endpoints</li> 
-<li>Backend for person labelling (updating person model and adding a new endpoint)</li> 
+<li>Backend for person labelling (updating person model and adding a new endpoint)</li>
+</tr>
+<tr>
+    <td class="tg-0pky">Sean Kim</td>
+    <td class="tg-0pky">skim867</td>
+    <td class="tg-0pky"><ul>
+<li>Frontend and backend for new pruning feature for Encounters.</li> 
+<li>Set up TTL for Encounters that haven't been modified for a year</li> 
+</tr>
 </tbody>
 </table>
