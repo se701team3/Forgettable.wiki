@@ -375,5 +375,12 @@ Team 2 Detailed Contribution Breakdown:
 <li>Fixes to delete person modal</li> 
 </ul></td>
 </tr>
+<tr>
+    <td class="tg-0pky">Henry Man</td>
+    <td class="tg-0pky">henrym25</td>
+    <td class="tg-0pky"><ul>
+<li>Front-end UI components for person labelling</li> 
+</ul></td>
+</tr>
 </tbody>
 </table>
