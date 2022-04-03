@@ -345,6 +345,12 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">bson566</td>
     <td class="tg-0pky"><ul>
 <li>Gender drop-down box when creating person entry</li>
+
+<tr>
+    <td class="tg-0pky">Ziming</td>
+    <td class="tg-0pky">zwan702</td>
+    <td class="tg-0pky"><ul>
+<li>Streaks to tracks the frequency of  the encounters</li> 
 </ul></td>
 </tr>
 </tbody>
