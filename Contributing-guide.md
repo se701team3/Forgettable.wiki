@@ -15,7 +15,8 @@ This guide takes you through the workflow you should follow when contributing to
 4. Create new feature branch
 5. Push changes to Forked repository
 6. Create pull request
-   1. Must be reviewed by at least two people
+   1. ~~Must be reviewed by at least two people~~
+   1. Pull request now only requires one person to review
 7. Success!
 
 ## Start contributing
