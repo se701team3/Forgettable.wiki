@@ -434,5 +434,11 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky"><ul>
 <li>Backend service, endpoints and testing for company feature</li> 
 </tr>
+<tr>
+    <td class="tg-0pky">Jack Chu</td>
+    <td class="tg-0pky">jchu270</td>
+    <td class="tg-0pky"><ul>
+<li>Added new routing path for encounters using ID in the URL, directly accesses the encounter list page with an open modal of the selected encounter.</li> 
+</tr>
 </tbody>
 </table>
