@@ -48,9 +48,8 @@ Development continued by: Team 2
 |Harris Tomy|@htom380|3|
 |Takahiro Ishiguro|@LemonPepperSeasoning|1|
 |Ajay Bisht|@abis555|2|
-||||
-||||
-||||
+|Michael Shaimerden|michaelrecycle|4|
+|Mark Guo|MarkGuo2000|4|
 
 -----
 
