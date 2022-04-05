@@ -46,7 +46,7 @@ Development continued by: Team 2
 |Mazen Darwish|@mdar365, @MazenDar|3|
 |Jack Morrow-Zhang|@jmor528|3|
 |Harris Tomy|@htom380|3|
-||||
+|Takahiro Ishiguro|@LemonPepperSeasoning|1|
 ||||
 ||||
 ||||
