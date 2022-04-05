@@ -457,5 +457,25 @@ Team 2 Detailed Contribution Breakdown:
 <li>Refactored faulty frontend tests and linting rules</li>
 <li>Created CI workflow for automated testing of linting and tests of frontend and backend </li> 
 </tr>
+<tr>
+    <td class="tg-0pky">Takahiro Ishiguro
+</td>
+    <td class="tg-0pky">tish386</td>
+    <td class="tg-0pky"><ul>
+<li>Shows birthdays of any contacts in the next 3 months</li>
+</tr>
+<tr>
+    <td class="tg-0pky">Michael Shaimerden</td>
+    <td class="tg-0pky">shsa677</td>
+    <td class="tg-0pky"><ul>
+<li>Autocomplete input on Create Encounter page using Google Maps API</li>
+<li>Embedded map showing encounter locations</li> 
+</tr>
+<tr>
+    <td class="tg-0pky">Mark Guo</td>
+    <td class="tg-0pky">gguo156</td>
+    <td class="tg-0pky"><ul>
+<li></li>
+</tr>
 </tbody>
 </table>
