@@ -446,5 +446,12 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky"><ul>
 <li>Frontend and Backend service, combining first_name and last_name field into a single name field</li> 
 </tr>
+<tr>
+    <td class="tg-0pky">Harris Tomy</td>
+    <td class="tg-0pky">htom380</td>
+    <td class="tg-0pky"><ul>
+<li>Refactored faulty frontend tests and linting rules</li>
+<li>Created CI workflow for automated testing of linting and tests of frontend and backend </li> 
+</tr>
 </tbody>
 </table>
