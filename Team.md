@@ -24,7 +24,7 @@ Initial contributors: Team 3
 |Hazel Williams|@noahjade|Frontend|
 |Rushaan Dumasia|@rushaan01|Frontend|
 |Louis Chuo|@uoa-lchu090|Frontend|
-
+|Michael Shaimerden|@shsa677|Frontend|
 Development continued by: Team 2
 
 |Name|GitHub username|Sub Team|
