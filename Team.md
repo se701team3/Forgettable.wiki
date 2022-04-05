@@ -475,7 +475,7 @@ Team 2 Detailed Contribution Breakdown:
     <td class="tg-0pky">Mark Guo</td>
     <td class="tg-0pky">gguo156</td>
     <td class="tg-0pky"><ul>
-<li></li>
+<li>Add Profile Pictures for Person</li>
 </tr>
 </tbody>
 </table>
