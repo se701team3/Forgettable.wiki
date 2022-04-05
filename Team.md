@@ -29,28 +29,27 @@ Development continued by: Team 2
 
 |Name|GitHub username|Sub Team|
 |---|---|---|
-|Henry Mitchell-Hibbert|@hmit106|4|
-|Bill Song|@Billsong19|4|
-|Ziming Wang|@zwan70w|4|
 |James Coppard|@nzbasic|1|
 |Bruce Zeng|@BruceZeng1|1|
 |Whan Jung|@wjun856|1|
+|Aaron Song|@asok3781|1|
+|Takahiro Ishiguro|@LemonPepperSeasoning|1|
 |Brendon Joe|@BraveNewWord|2|
 |Henry Man|@henrym25|2|
 |Jack Chu|@bikkku|2|
-|Sean Kim|@seanhogunkim|3|
-|Dylan Jung|@dj5822|4|
-|Aaron Song|@asok3781|1|
-|Andy Kweon|@skwe902|3|
 |Jiaqi Li|@JL-2644|2|
+|Ajay Bisht|@abis555|2|
+|Sean Kim|@seanhogunkim|3|
+|Andy Kweon|@skwe902|3|
 |Mazen Darwish|@mdar365, @MazenDar|3|
 |Jack Morrow-Zhang|@jmor528|3|
 |Harris Tomy|@htom380|3|
-|Takahiro Ishiguro|@LemonPepperSeasoning|1|
-|Ajay Bisht|@abis555|2|
-|Michael Shaimerden|michaelrecycle|4|
-|Mark Guo|MarkGuo2000|4|
-
+|Henry Mitchell-Hibbert|@hmit106|4|
+|Bill Song|@Billsong19|4|
+|Ziming Wang|@zwan70w|4|
+|Michael Shaimerden|@michaelrecycle|4|
+|Mark Guo|@MarkGuo2000|4|
+|Dylan Jung|@dj5822|4|
 -----
 
 Team 3 Detailed Contribution Breakdown:
