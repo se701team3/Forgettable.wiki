@@ -371,6 +371,12 @@ Team 2 Detailed Contribution Breakdown:
 <li>Add goal setting feature frontend</li> 
 
 <tr>
+    <td class="tg-0pky">Whan Jung</td>
+    <td class="tg-0pky">wjun856</td>
+    <td class="tg-0pky"><ul>
+<li>Add goal setting feature and tests backend</li>
+
+<tr>
     <td class="tg-0pky">Brendon Joe</td>
     <td class="tg-0pky">bjoe322</td>
     <td class="tg-0pky"><ul>
